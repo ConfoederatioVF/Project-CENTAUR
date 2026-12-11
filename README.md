@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is now under the jursidiction of [**CAD-Preservés**](https://github.com/CAD-Preserves/), and has been duly migrated to [CENTAUR](https://github.com/CAD-Preserves/CENTAUR).
+
 # CENTAUR
 
 Demographic research covering Northern America (U.S. & Canada) for the pre-Columbian Holocene (10000BC-1500AD). Part of [Velkscala](https://github.com/ConfoederatioVF/Velkscala) regional modelling, and ultimately wound up first in the [Stadestér 1.0](https://confoederatio.org/papers/Stadest%C3%A9r%201.0%20-%20A%20Global%20Database%20of%2041000%2B%20Cities%20From%203000BC%20to%20the%20Present.pdf) paper. 
